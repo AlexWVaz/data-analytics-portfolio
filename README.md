@@ -6,6 +6,15 @@ Senior Food Processing & Facilities Management Professional → AI-Integrated Da
 Started: February 18, 2026
 
 ## Skills (Learning)
+**Week 1 Progress (Feb 18-21, 2026):**
+- Excel: Module 1 complete (Core Excel skills)
+- SQL: Introduction to SQL complete (SELECT, WHERE, filtering)
+
+**Currently studying:**
+- Excel Skills for Business: Essentials - Module 2 (Calculations)
+- SQL Fundamentals Track - Course 2 (Intermediate SQL)
+
+**Tech stack:**
 SQL • Python • Power BI • Excel • AI Integration
 
 ## Projects
